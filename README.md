@@ -4,8 +4,8 @@ Cheap first-year domain prices often hide a much higher renewal. This repo snaps
 the **first-year and renewal list price of 532 top-level domains** (every IANA root-zone TLD it sells) from one registrar's
 public pricing endpoint, so the gap is easy to check before you register a name.
 
-**Latest snapshot: 2026-11-23.** 322 of 532 extensions renew at **2× or more** their
-first-year price; 188 renew at 5× or more.
+**Latest snapshot: 2026-11-30.** 324 of 532 extensions renew at **2× or more** their
+first-year price; 191 renew at 5× or more.
 
 > Source: Porkbun's public pricing API (`https://api.porkbun.com/api/json/v3/pricing/get`), list prices in USD, fetched as-is.
 > One registrar's prices on one date — **not a market average** and not a quote from any other
@@ -26,6 +26,7 @@ first-year price; 188 renew at 5× or more.
 | .space | $1.96 | $26.26 | 13.4× |
 | .live | $2.57 | $31.41 | 12.2× |
 | .fun | $2.57 | $31.41 | 12.2× |
+| .me | $1.52 | $17.27 | 11.4× |
 | .xyz | $1.29 | $14.21 | 11.0× |
 | .website | $1.96 | $21.11 | 10.8× |
 | .blog | $2.06 | $21.11 | 10.2× |
@@ -33,10 +34,10 @@ first-year price; 188 renew at 5× or more.
 | .finance | $6.69 | $58.19 | 8.7× |
 | .agency | $3.60 | $27.29 | 7.6× |
 | .company | $2.57 | $19.05 | 7.4× |
+| .cloud | $2.87 | $21.11 | 7.4× |
 | .tech | $6.99 | $50.98 | 7.3× |
 | .info | $3.60 | $22.14 | 6.2× |
 | .health | $10.81 | $62.31 | 5.8× |
-| .cloud | $3.88 | $21.11 | 5.4× |
 | .email | $5.66 | $28.32 | 5.0× |
 | .design | $10.81 | $46.86 | 4.3× |
 | .club | $4.12 | $15.96 | 3.9× |
@@ -52,7 +53,7 @@ first-year price; 188 renew at 5× or more.
 
 ## Popular extensions with the same price every year
 
-.ai, .com, .gg, .me, .net
+.ai, .com, .gg, .net
 
 ## Largest renewal gaps in dollars (all extensions)
 
@@ -80,24 +81,28 @@ Moves under 10 cents or 1% are left out as currency noise.
 
 | TLD | First year | Renewal |
 |---|---|---|
-| .au | $8.19 → $7.99 | $8.19 → $7.99 |
-| .bot | $22.00 → $14.93 | $52.01 → $52.01 |
-| .ca | $8.65 → $6.47 | $9.13 → $9.06 |
-| .deal | $14.00 → $9.78 | $31.41 → $31.41 |
-| .earth | $15.96 → $5.66 | $15.96 → $16.26 |
-| .eat | $13.90 → $12.87 | $13.90 → $12.87 |
-| .fast | $11.00 → $7.72 | $23.69 → $23.69 |
-| .fly | $13.90 → $12.87 | $13.90 → $12.87 |
-| .free | $16.00 → $11.33 | $31.41 → $31.41 |
-| .here | $13.90 → $12.87 | $13.90 → $12.87 |
-| .hot | $19.00 → $12.87 | $41.71 → $41.71 |
-| .io | $28.12 → $20.91 | $51.80 → $51.80 |
-| .locker | $5.66 → $3.60 | $31.41 → $31.41 |
-| .moi | $11.00 → $7.72 | $21.11 → $21.11 |
-| .now | $15.00 → $10.81 | $31.41 → $31.41 |
-| .spot | $11.00 → $7.72 | $21.11 → $21.11 |
-| .talk | $16.00 → $11.33 | $31.41 → $31.41 |
-| .you | $11.00 → $7.72 | $18.54 → $18.54 |
+| .basketball | $41.88 → $41.71 | $42.88 → $41.71 |
+| .bible | $40.68 → $40.68 | $41.88 → $40.68 |
+| .ca | $6.47 → $8.63 | $9.06 → $9.11 |
+| .cloud | $3.88 → $2.87 | $21.11 → $21.11 |
+| .co | $15.76 → $2.37 | $31.20 → $31.20 |
+| .cx | $16.53 → $16.53 | $16.98 → $16.53 |
+| .desi | $13.05 → $13.90 | $13.05 → $13.90 |
+| .earth | $5.66 → $5.66 | $16.26 → $15.96 |
+| .la | $27.34 → $27.34 | $27.94 → $27.34 |
+| .ltda | $29.35 → $29.35 | $30.16 → $29.35 |
+| .me | $17.27 → $1.52 | $17.27 → $17.27 |
+| .menu | $26.96 → $26.26 | $26.96 → $26.26 |
+| .moe | $6.69 → $6.69 | $13.05 → $12.87 |
+| .mx | $17.99 → $12.99 | $41.23 → $41.23 |
+| .one | $4.63 → $1.53 | $20.08 → $20.08 |
+| .osaka | $26.68 → $26.26 | $26.88 → $26.26 |
+| .rugby | $41.98 → $41.71 | $42.98 → $41.71 |
+| .spa | $21.61 → $21.11 | $21.61 → $21.11 |
+| .srl | $27.29 → $27.29 | $28.03 → $27.29 |
+| .sucks | $205.46 → $205.46 | $213.14 → $205.46 |
+| .taipei | $14.98 → $14.93 | $15.19 → $14.93 |
+| .vegas | $15.96 → $15.96 | $43.39 → $41.66 |
 
 ## Files
 
